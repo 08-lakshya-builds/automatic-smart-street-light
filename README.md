@@ -1,4 +1,4 @@
-# Automatic Smart Street Light System
+<img width="598" height="497" alt="image" src="https://github.com/user-attachments/assets/177f348a-a559-49ea-9896-dbd63b289b50" /># Automatic Smart Street Light System
 
 An Arduino-based automatic street lighting system that uses an LDR sensor to detect ambient light and automatically controls an LED according to surrounding light conditions.
 
@@ -69,6 +69,22 @@ The LED is connected through a 1 kΩ current-limiting resistor.
 - Arduino code developed and uploaded to GitHub.
 - Circuit simulated using Wokwi.
 - Project documentation prepared.
+
+
+## 📸 Project Simulation
+
+The Automatic Smart Street Light system was designed and tested using Wokwi.
+
+### Circuit Diagram
+<img width="598" height="497" alt="image" src="https://github.com/user-attachments/assets/86a500a3-ee8b-4806-bd03-a20abd2d1cd6" />
+
+
+
+### Simulation Output
+<img width="1917" height="823" alt="LED ON" src="https://github.com/user-attachments/assets/a2121ba1-17d2-4c23-8429-61223dadb7e2" />
+<img width="1893" height="811" alt="LED OFF" src="https://github.com/user-attachments/assets/99b4d6b3-daf7-4380-ac87-cc019d8030ed" />
+
+
 
 ## Future Improvements
 
